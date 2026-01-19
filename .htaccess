@@ -1,0 +1,14 @@
+Options -Indexes
+DirectoryIndex index.php
+
+# Error Pages
+ErrorDocument 400 /nhellaundry/error/400.php
+ErrorDocument 403 /nhellaundry/error/403.php
+ErrorDocument 404 /nhellaundry/error/404.php
+ErrorDocument 500 /nhellaundry/error/500.html
+
+#untuk maintenance
+#RewriteEngine On
+#RewriteCond %{REQUEST_URI} !/maintenance.php$
+#RewriteRule ^(.*)$ /maintenance.php [R=503,L]
+#ErrorDocument 503 /nhellaundry/error/maintenance.php
